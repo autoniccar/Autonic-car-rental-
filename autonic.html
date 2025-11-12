@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonic Car Rental Services | Drive in Comfort & Style</title>
+    <meta name="description" content="Autonic Car Rental Services - premium and affordable vehicle rentals in Lagos. Hire cars for weddings, airport transfers, business, or leisure.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#d4af37",
+                        dark: "#1a1a1a",
+                        light: "#f9fafb"
+                    },
+                    fontFamily: {
+                        'display': ['"Playfair Display"', 'serif'],
+                        'body': ['"Open Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-light font-body text-dark">
+
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-primary rounded-full"></div>
+                <h1 class="text-2xl font-display font-bold text-dark">Autonic Car Rental</h1>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold">
+                <a href="#home" class="hover:text-primary">Home</a>
+                <a href="#fleet" class="hover:text-primary">Fleet</a>
+                <a href="#why-us" class="hover:text-primary">Why Choose Us</a>
+                <a href="#contact" class="hover:text-primary">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="relative bg-dark text-white py-24 text-center bg-cover bg-center" style="background-image: url('IMG20251030065839.jpg');">
+        <div class="bg-black bg-opacity-60 absolute inset-0"></div>
+        <div class="relative z-10 container mx-auto px-4">
+            <h2 class="text-4xl md:text-6xl font-display font-bold mb-6 text-primary">Drive in Comfort & Style</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Premium and affordable car rental services across Lagos — perfect for events, airport transfers, and daily rides.</p>
+            <a href="#fleet" class="bg-primary text-dark px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">View Our Fleet</a>
+        </div>
+    </section>
+
+    <section id="fleet" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-display font-bold text-center mb-12 text-dark">Our Featured Vehicles</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="bg-light rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="IMG20251030065759.jpg" alt="Acura Luxury SUV" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-display font-bold mb-2">Acura Luxury SUV (Black)</h3>
+                        <p class="text-gray-600 mb-3">Executive comfort for corporate use, airport runs, or family trips.</p>
+                        <p class="font-semibold text-primary">₦170,000 / day</p>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="IMG20251030065807.jpg" alt="Toyota Camry Red" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-display font-bold mb-2">Toyota Camry (Red)</h3>
+                        <p class="text-gray-600 mb-3">Reliable and spacious sedan for daily errands and comfortable commutes.</p>
+                        <p class="font-semibold text-primary">₦40,000 / day</p>
+                    </div>
+                </div>
+
+                <div class="bg-light rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=800&q=80" alt="Mercedes-Benz" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-display font-bold mb-2">Mercedes-Benz E-Class</h3>
+                        <p class="text-gray-600 mb-3">Elegant ride for weddings, VIP transfers, and corporate use.</p>
+                        <p class="font-semibold text-primary">₦60,000 / day</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="py-20 bg-dark text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-display font-bold mb-12 text-primary">Why Choose Autonic</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div>
+                    <i class="fas fa-car text-4xl mb-4 text-primary"></i>
+                    <h4 class="text-xl font-semibold mb-2">Wide Range of Vehicles</h4>
+                    <p class="text-gray-300">From economy sedans to executive SUVs — choose what fits your journey.</p>
+                </div>
+
+                <div>
+                    <i class="fas fa-user-shield text-4xl mb-4 text-primary"></i>
+                    <h4 class="text-xl font-semibold mb-2">Reliable & Safe</h4>
+                    <p class="text-gray-300">All our cars are serviced regularly and come with professional drivers on request.</p>
+                </div>
+
+                <div>
+                    <i class="fas fa-hand-holding-usd text-4xl mb-4 text-primary"></i>
+                    <h4 class="text-xl font-semibold mb-2">Affordable Pricing</h4>
+                    <p class="text-gray-300">Get premium comfort without breaking the bank — best rates in Lagos guaranteed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-display font-bold mb-6 text-dark">Book Your Ride Today</h2>
+            <p class="text-lg text-gray-600 mb-8">Fill the form below to place an order. We will confirm your booking shortly.</p>
+            <p class="text-lg text-gray-600 mb-8">26 Admiralty Way, Lekki Phase 1, Lagos | Call: +234 911 831 4291, +234 814 546 4178</p>
+
+            <form class="max-w-xl mx-auto bg-gray-100 p-8 rounded-2xl shadow-lg" 
+                  action="mailto:autoniccars@gmail.com?subject=Car%20Rental%20Order%20Request" 
+                  method="POST" 
+                  enctype="text/plain">
+                
+                <h3 class="text-xl font-display font-bold mb-4 text-primary">Order Form</h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <input type="text" name="Full Name" placeholder="Full Name" class="px-4 py-3 rounded-lg outline-none" required>
+                    <input type="text" name="Phone Number" placeholder="Phone Number" class="px-4 py-3 rounded-lg outline-none" required>
+                </div>
+                
+                <input type="email" name="Email Address" placeholder="Email Address" class="w-full px-4 py-3 rounded-lg outline-none mb-4" required>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <input type="text" name="Car Requested" placeholder="Car Requested (e.g., Toyota Camry)" class="px-4 py-3 rounded-lg outline-none" required>
+                    <input type="number" name="Rental Days" placeholder="Number of Rental Days" class="px-4 py-3 rounded-lg outline-none" min="1" required>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <input type="date" name="Start Date" placeholder="Start Date" class="px-4 py-3 rounded-lg outline-none" required>
+                    <input type="time" name="Pickup Time" placeholder="Pickup Time" class="px-4 py-3 rounded-lg outline-none" required>
+                </div>
+
+                <textarea name="Pickup Location" placeholder="Detailed Pickup Location/Address" class="w-full px-4 py-3 rounded-lg outline-none mb-4" required></textarea>
+                
+                <button type="submit" class="bg-primary text-dark px-8 py-3 rounded-full font-semibold hover:bg-yellow-500 transition">Place Order</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-gray-300 py-10">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-xl font-display font-bold text-primary mb-2">Autonic Car Rental Services</h3>
+            <p class="mb-4">26 Admiralty Way, Lekki Phase 1, Lagos</p>
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="#" class="hover:text-primary"><i class="fab fa-facebook text-xl"></i></a>
+                <a href="#" class="hover:text-primary"><i class="fab fa-instagram text-xl"></i></a>
+                <a href="#" class="hover:text-primary"><i class="fab fa-twitter text-xl"></i></a>
+                <a href="#" class="hover:text-primary"><i class="fab fa-whatsapp text-xl"></i></a>
+            </div>
+            <p class="text-sm text-gray-500">&copy; 2025 Autonic Car Rental Services. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
